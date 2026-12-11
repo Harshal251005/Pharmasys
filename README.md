@@ -2,8 +2,6 @@
 
 A clinic management system built with C# and ASP.NET using a three-tier architecture. It handles patients, doctors, appointments and related clinic records.
 
-> Based on [Clinic-Management-System-ASP.NET](https://github.com/harismuneer/Clinic-Management-System-ASP.NET) by Haris Muneer and contributors. Original copyright and license are retained.
-
 ## Tech Stack
 - **Frontend:** HTML, CSS, Bootstrap, JavaScript
 - **Backend:** C#, ASP.NET
